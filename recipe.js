@@ -1,0 +1,11 @@
+let fname = prompt("what is your firstname?");
+let lname = prompt("what is your lastname?");
+let conName = confirm(`${fname} ${lname}`);
+console.log(fname);
+console.log(lname);
+console.log(`${fname} ${lname}`);
+alert(`${fname} ${lname}`);
+var websiteName = "Nandhu's kitchen";
+const password = "sowmya";
+let nameEl = document.getElementById("name-El");
+nameEl.textContent = `Welcome ${fname} ${lname}`;
